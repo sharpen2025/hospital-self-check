@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>우리 병원 마케팅 전 자가진단 | 병원마케팅J의 병원이야기</title>
+<meta name="description" content="광고비를 써도 그대로인 병원, 원인은 병원 안에 있을 수 있습니다. 3분 자가진단으로 우리 병원이 새는 곳을 점수로 확인하세요.">
+<meta property="og:title" content="우리 병원 마케팅 전 자가진단 (3분)">
+<meta property="og:description" content="직원, 전화 응대, 진료, 리뷰, 광고까지 28문항. 우리 병원이 새는 곳을 점수로 확인하세요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--or:#FC8C1E;--or2:#fff3e6;--ink:#1d1d1f;--sub:#6e6e73;--line:#ececf0;--bg:#f6f6f7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 80px}
+.label{font-size:14px;color:var(--sub);margin-bottom:10px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--or);margin-right:8px;vertical-align:middle;position:relative;top:-1px}
+h1{font-size:34px;line-height:1.3;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--or)}
+.lead{font-size:17px;line-height:1.75;color:#3a3a3c;margin-top:14px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{font-size:13px;font-weight:600;background:var(--bg);border-radius:20px;padding:6px 12px;color:#3a3a3c}
+.btn{display:inline-block;border:0;cursor:pointer;font-family:inherit;font-size:17px;font-weight:700;border-radius:14px;padding:16px 22px;background:var(--ink);color:#fff;text-decoration:none;text-align:center}
+.btn.or{background:var(--or)}
+.btn.ghost{background:var(--bg);color:var(--ink)}
+.btn.full{display:block;width:100%}
+.intro .btn{margin-top:26px}
+.prog{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);padding:12px 0 10px;z-index:5;margin:0 -20px;padding-left:20px;padding-right:20px}
+.prog .row{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-bottom:7px}
+.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--or);border-radius:6px;transition:width .3s}
+.sec{margin-top:34px}
+.sec .tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--or);background:var(--or2);border-radius:20px;padding:3px 10px;margin-bottom:8px}
+.sec h2{font-size:23px;font-weight:800;letter-spacing:-.015em;line-height:1.35}
+.sec .why{font-size:15px;color:var(--sub);line-height:1.65;margin-top:6px}
+.q{background:var(--bg);border-radius:16px;padding:18px 16px 14px;margin-top:12px}
+.q .t{font-size:16.5px;font-weight:600;line-height:1.55}
+.q .t b{color:var(--or);margin-right:6px}
+.opts{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:block;text-align:center;font-size:12.5px;line-height:1.3;padding:10px 2px;border-radius:10px;background:#fff;color:#3a3a3c;border:1px solid var(--line);min-height:48px;display:flex;align-items:center;justify-content:center}
+.opts input:checked+span{background:var(--or);color:#fff;border-color:var(--or);font-weight:700}
+.q.miss{box-shadow:0 0 0 2px #ff6b6b inset}
+.size{margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.submit{margin-top:36px}
+.note{font-size:13px;color:var(--sub);line-height:1.6;margin-top:12px;text-align:center}
+#result{display:none}
+.score{background:var(--bg);border-radius:22px;padding:26px 22px;text-align:center;margin-top:18px}
+.score .n{font-size:76px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.score .n small{font-size:24px;color:var(--sub);font-weight:700}
+.score .g{display:inline-block;margin-top:12px;font-size:15px;font-weight:800;color:#fff;background:var(--or);border-radius:20px;padding:6px 14px}
+.score .d{font-size:16px;line-height:1.7;color:#3a3a3c;margin-top:14px;text-align:left}
+.areas{margin-top:22px}
+.area{display:grid;grid-template-columns:118px 1fr 52px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.area .nm{font-size:14.5px;font-weight:600}
+.area .b{height:10px;border-radius:10px;background:var(--line);overflow:hidden}
+.area .b i{display:block;height:100%;border-radius:10px}
+.area .v{font-size:14px;font-weight:700;text-align:right}
+.fix{margin-top:28px}
+.fix h3{font-size:21px;font-weight:800;margin-bottom:4px}
+.fix .card{background:var(--bg);border-radius:16px;padding:18px;margin-top:12px}
+.fix .card .h{font-size:17px;font-weight:800}
+.fix .card .h span{color:var(--or);margin-right:6px}
+.fix .card .s{font-size:13px;color:var(--sub);margin-top:2px}
+.fix .card ul{list-style:none;margin-top:10px}
+.fix .card li{font-size:15px;line-height:1.65;padding-left:16px;position:relative;margin-bottom:5px}
+.fix .card li:before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--or)}
+.cta{background:var(--or2);border-radius:22px;padding:24px 20px;margin-top:30px}
+.cta .k{font-size:13.5px;font-weight:700;color:#c96a0a}
+.cta h3{font-size:22px;font-weight:800;line-height:1.4;margin:6px 0 8px}
+.cta p{font-size:15.5px;line-height:1.7;color:#3a3a3c}
+.cta .btn{margin-top:16px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.foot{margin-top:40px;font-size:12.5px;color:#a1a1a6;line-height:1.7;text-align:center}
+.foot a{color:#8e8e93}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:14px;padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(max-width:480px){h1{font-size:28px}.opts span{font-size:11.5px;padding:8px 1px}.area{grid-template-columns:96px 1fr 46px}.score .n{font-size:64px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section class="intro" id="intro">
+  <div class="label"><span class="dot"></span>병원마케팅J의 병원이야기 · 3분 자가진단</div>
+  <h1>광고비를 써도 그대로라면,<br><em>병원 안부터</em> 점검해 보세요</h1>
+  <p class="lead">16년 동안 병원 마케팅을 하면서 본 것이 있습니다. 광고가 안 먹히는 병원은 대부분 병원 안에 새는 곳이 있었습니다. 직원, 전화 응대, 진료, 리뷰, 광고까지. 유튜브 영상 「컴플레인 많은 병원이 마케팅보다 먼저 해야 할 4가지」에서 말씀드린 내용을 28문항으로 만들었습니다.</p>
+  <div class="meta"><span class="chip">28문항</span><span class="chip">약 3분</span><span class="chip">8개 영역 점수</span><span class="chip">개인정보 입력 없음</span></div>
+  <button class="btn or full" onclick="start()">진단 시작하기</button>
+  <p class="note">원장님, 실장님 모두 답하셔도 됩니다. 두 분의 점수를 비교해 보면 더 많은 게 보입니다.</p>
+</section>
+
+<section id="quiz" style="display:none">
+  <div class="prog"><div class="row"><span>진행률</span><span id="pc">0 / 28</span></div><div class="bar"><i id="pb"></i></div></div>
+  <div class="sec">
+    <span class="tag">시작 전에</span>
+    <h2>우리 병원 직원 수는?</h2>
+    <div class="size" id="size">
+      <label class="opts" style="display:block"><input type="radio" name="size" value="s"><span>10명 미만</span></label>
+      <label class="opts" style="display:block"><input type="radio" name="size" value="m"><span>10~29명</span></label>
+      <label class="opts" style="display:block"><input type="radio" name="size" value="l"><span>30명 이상</span></label>
+    </div>
+  </div>
+  <div id="qs"></div>
+  <div class="submit"><button class="btn or full" onclick="finish()">결과 보기</button><p class="note" id="warn"></p></div>
+</section>
+
+<section id="result">
+  <div class="label"><span class="dot"></span>진단 결과</div>
+  <h1 id="rTitle">우리 병원 점수</h1>
+  <div class="score">
+    <div class="n"><span id="rScore">0</span><small> / 100</small></div>
+    <div class="g" id="rGrade"></div>
+    <p class="d" id="rDesc"></p>
+  </div>
+  <div class="areas" id="rAreas"></div>
+  <div class="fix" id="rFix"></div>
+
+  <div class="cta">
+    <div class="k">우리 병원은 어디서부터?</div>
+    <h3>병원마케팅 고민, 무료로 진단해 드립니다</h3>
+    <p>홈페이지와 SNS를 직접 살펴보고, 어디부터 손봐야 할지 이메일로 정리해 드립니다. 신청하신 분께는 「마케팅 전에, 병원 안부터」 PDF 자료(갤럽 Q12 관리자 가이드 포함)도 함께 보내드립니다.</p>
+    <a class="btn or full" href="https://naver.me/GEd0FqnX" target="_blank" rel="noopener">무료진단 신청하기</a>
+    <div class="row2">
+      <a class="btn ghost" href="https://youtu.be/7M77gxjCe7A" target="_blank" rel="noopener">전체 영상 보기</a>
+      <button class="btn ghost" onclick="copyResult()">결과 복사</button>
+    </div>
+  </div>
+  <button class="btn ghost full" style="margin-top:12px" onclick="retry()">다시 진단하기</button>
+</section>
+
+<p class="foot">병원마케팅J의 병원이야기 · <a href="https://www.youtube.com/@%EB%B3%91%EC%9B%90%EB%A7%88%EC%BC%80%ED%8C%85J" target="_blank" rel="noopener">youtube.com/@병원마케팅J</a><br>이 진단은 병원 운영 참고용이며, 답변은 저장되거나 전송되지 않습니다.</p>
+</div>
+<div class="toast" id="toast">결과를 복사했어요</div>
+
+<script>
+const SCALE=["전혀<br>아니다","아니다","보통","그렇다","매우<br>그렇다"];
+const AREAS=[
+ {k:"A",nm:"직원 만족·이직",w:20,why:"직원이 자주 바뀌면 환자는 계속 1~3개월짜리 서비스를 받습니다. 퇴사는 그만두기 몇 달 전에 이미 결정됩니다.",
+  q:["최근 6개월 안에 직원 만족도 설문(이름 없이 답하는 방식)을 한 적이 있다.",
+     "최근 1년 동안 그만둔 직원이 거의 없다.",
+     "환자를 응대하는 직원 대부분이 1년 이상 함께 일했다.",
+     "실장·팀장 같은 중간 관리자에 대한 직원들의 생각도 확인하고 있다.",
+     "직원과 업무 외에 정기적으로 이야기(면담)하는 시간이 있다."],
+  fix:["갤럽 Q12 문항으로 익명 설문을 만들어 원장님을 뺀 전 직원(중간 관리자 포함)에게 받습니다.","3개월에 한 번(최소 6개월에 한 번) 같은 문항으로 반복하고, 결과는 2주 안에 직원들에게 공유합니다.","가장 낮은 문항 1~2개만 골라 이번 분기에 바꿀 한 가지를 정합니다."]},
+ {k:"B",nm:"전화 응대",w:12,why:"우리 병원에 전화했다는 건 이미 올 마음이 반쯤 있다는 뜻입니다. 첫마디에서 놓치면 광고비가 그대로 샙니다.",
+  q:["최근 3개월 안에 지인을 통해 우리 병원에 상담 전화를 걸어 응대를 확인해 본 적이 있다.",
+     "같은 질문으로 경쟁 병원에도 전화해 응대를 비교해 본 적이 있다.",
+     "전화 받는 첫마디(인사·병원 이름·응대자 이름)가 정해져 있고 지켜진다.",
+     "자주 묻는 질문은 누가 전화를 받아도 같은 답을 한다."],
+  fix:["직원이 목소리를 모르는 지인에게 실제 상담 질문으로 우리 병원과 경쟁 병원 5곳에 전화하게 하고 녹음합니다.","인사, 병원 이름, 답변 정확도, 예약 유도, 마무리를 비교해 순위를 매깁니다.","자주 묻는 질문 10개의 답변 기준을 한 장으로 정리해 데스크에 둡니다."]},
+ {k:"C",nm:"환자 경험",w:12,why:"원장님은 환자가 되어볼 수 없습니다. 예약부터 수납까지 환자의 하루를 직접 겪어봐야 새는 곳이 보입니다.",
+  q:["예약부터 진료·상담·수납까지 환자 입장에서 직접 겪어보는 점검(미스터리 쇼퍼)을 해본 적이 있다.",
+     "대기실에서 오래 기다리며 불편해하는 환자가 거의 없다.",
+     "환자가 무언가를 물으면 '잠시만요, 물어보고 올게요' 없이 바로 답하는 경우가 대부분이다."],
+  fix:["직원들에게 '이번 달 미스터리 쇼퍼가 온다'고만 알리고, 예약 전화부터 시술 직전까지 환자와 똑같이 경험해 봅니다.","단계마다 응대, 대기, 설명, 표정을 기록해 보고서로 만들고 직원들과 함께 봅니다.","신입 직원마다 선배 한 명을 짝으로 정해, 혼자 환자 질문을 감당하지 않게 합니다."]},
+ {k:"D",nm:"원장님 진료",w:12,why:"원장님 진료는 아무도 지적하지 않습니다. 리뷰는 결국 진료실에서 시작됩니다.",
+  q:["원장님 진료 장면을 영상이나 녹음으로 직접 확인해 본 적이 있다.",
+     "진료 태도나 설명에 대한 컴플레인이 거의 없다.",
+     "진료를 마친 환자가 어떤 표정으로 나가는지 원장님이 알고 있다."],
+  fix:["원장님 본인만 보는 용도로 진료실 카메라를 두고(환자 동의·개인정보 기준 확인), 일주일에 몇 장면씩 소리 없이 봅니다.","환자가 나갈 때의 표정, 설명이 길어지는 지점, 환자가 말을 못 꺼내는 지점을 메모합니다.","'나는 웃으며 했는데'와 화면 속 내 표정이 같은지 확인합니다."]},
+ {k:"E",nm:"직원 표정·분위기",w:10,why:"병원에 들어설 때 직원 표정만 봐도 그 병원의 매출이 보입니다. 표정이 밝은 병원은 마케팅을 하면 바로 오릅니다.",
+  q:["원장님이 진료실 밖(데스크·대기실·간호팀)의 분위기를 의식적으로 살펴본다.",
+     "데스크 직원이 환자를 밝게 맞이한다(서서 인사하는 등).",
+     "직원끼리 이야기하느라 환자를 기다리게 하는 일이 없다."],
+  fix:["오늘 화장실에 다녀오는 길에 데스크, 간호팀, 대기실, 수술 대기 직원의 표정을 훑어봅니다.","표정이 유독 굳은 자리가 있다면 그 자리의 업무량과 관리자부터 확인합니다.","문 앞 인사 방식(서서, 눈 맞추며)을 정해 모두가 같게 합니다."]},
+ {k:"F",nm:"리뷰 전략",w:14,why:"모든 진료 리뷰가 골고루 쌓이면 어느 것도 특별해 보이지 않습니다. 한 가지 진료 리뷰가 꾸준히 쌓여야 '그 진료로 유명한 병원'이 됩니다.",
+  q:["우리 병원이 가장 알려지고 싶은 진료 한 가지가 정해져 있다.",
+     "그 진료에 특히 만족한 환자에게 골라서 리뷰를 부탁한다.",
+     "그 진료에 대한 리뷰가 꾸준히(열흘에 한 건 이상) 쌓이고 있다.",
+     "리뷰 쓰는 방법이 어려운 환자에게 직원이 옆에서 친절히 안내한다."],
+  fix:["가장 알려지고 싶은 진료 한 가지를 정합니다(안과라면 백내장, 치과라면 사랑니 등).","그 진료를 받고 정말 만족한 환자분께만 정중히 리뷰를 부탁드립니다. 일주일에 한 명이면 충분합니다.","대가(할인·쿠폰)를 주거나 문구를 대신 써드리지 않습니다. 환자분 말씀 그대로 쓰시도록 방법만 안내합니다."]},
+ {k:"G",nm:"후기 점검·사진",w:10,why:"위반 의심 후기는 네이버가 알아서 걸러주지 않습니다. 홈페이지에 실제 환자 얼굴이 있고 없고는 천지 차이입니다.",
+  q:["우리 지역·진료과 검색 결과에 올라오는 위반 의심 후기(내돈내산 위장 등)를 정기적으로 확인하고 신고한다.",
+     "동의를 받고 환자와 함께 찍은 사진을 꾸준히 모으고 있다.",
+     "홈페이지 사진이 실제 우리 환자층을 보여준다(AI 모델이나 무관한 이미지가 아니다)."],
+  fix:["매주 정해진 요일·시간에 우리 지역·진료과 검색어로 위반 의심 게시물을 찾아 신고하는 루틴을 만듭니다(우리 병원 글 점검부터).","마케팅 업체가 있다면 이 루틴을 맡겨 달라고 요청합니다.","오길 바라는 환자층(예: 부모님을 모시고 온 자녀)이 보이는 사진을 촬영·게시 동의서와 함께 모읍니다."]},
+ {k:"H",nm:"광고·인식",w:10,why:"마케팅은 인식의 싸움입니다. 필요할 때 보이느냐, 필요할 때 떠오르느냐. 한 번 크게보다 끊기지 않게가 중요합니다.",
+  q:["광고를 한 번에 크게가 아니라 적은 금액으로 끊기지 않게 운영한다.",
+     "블로그·인스타그램 같은 콘텐츠가 꾸준히(주 여러 번) 올라간다.",
+     "'○○ 하면 우리 병원'이 떠오르게 하는 메시지가 하나로 정해져 있다."],
+  fix:["하루 만 원이라도 괜찮으니 네이버·플레이스·지역 광고를 끊기지 않게 돌립니다.","한 메시지가 기억되려면 여러 번 보여야 합니다. 콘텐츠를 꾸준한 주기로 올립니다.","리뷰 전략에서 정한 진료 한 가지와 광고·콘텐츠 메시지를 하나로 맞춥니다."]}
+];
+let total=0;AREAS.forEach(a=>total+=a.q.length);
+const qs=document.getElementById('qs');
+let qi=0;
+AREAS.forEach((a,ai)=>{
+  const s=document.createElement('div');s.className='sec';
+  s.innerHTML=`<span class="tag">${ai+1}. ${a.nm}</span><h2>${a.nm}</h2><p class="why">${a.why}</p>`;
+  a.q.forEach((t,j)=>{qi++;
+    const d=document.createElement('div');d.className='q';d.id=`q_${a.k}${j}`;
+    d.innerHTML=`<div class="t"><b>${qi}</b>${t}</div><div class="opts">${SCALE.map((l,v)=>`<label><input type="radio" name="${a.k}${j}" value="${v}"><span>${l}</span></label>`).join('')}</div>`;
+    s.appendChild(d);});
+  qs.appendChild(s);
+});
+document.addEventListener('change',e=>{if(e.target.type==='radio'){const n=[...document.querySelectorAll('#qs input:checked')].length;document.getElementById('pc').textContent=`${n} / ${total}`;document.getElementById('pb').style.width=(n/total*100)+'%';const q=e.target.closest('.q');if(q)q.classList.remove('miss');}});
+function start(){document.getElementById('intro').style.display='none';document.getElementById('quiz').style.display='block';window.scrollTo(0,0);}
+function retry(){document.querySelectorAll('input').forEach(i=>i.checked=false);document.getElementById('pc').textContent=`0 / ${total}`;document.getElementById('pb').style.width='0';document.getElementById('result').style.display='none';document.getElementById('quiz').style.display='block';window.scrollTo(0,0);}
+let LAST='';
+function color(p){return p>=75?'#34c759':p>=50?'#FC8C1E':'#ff6b6b'}
+function finish(){
+  let miss=null;
+  AREAS.forEach(a=>a.q.forEach((_,j)=>{const c=document.querySelector(`input[name="${a.k}${j}"]:checked`);const el=document.getElementById(`q_${a.k}${j}`);if(!c){el.classList.add('miss');if(!miss)miss=el;}}));
+  if(miss){document.getElementById('warn').textContent='아직 답하지 않은 문항이 있어요. 빨간 테두리 문항을 확인해 주세요.';miss.scrollIntoView({behavior:'smooth',block:'center'});return;}
+  const size=(document.querySelector('input[name="size"]:checked')||{}).value||'';
+  let score=0;const res=AREAS.map(a=>{let s=0;a.q.forEach((_,j)=>{s+=+document.querySelector(`input[name="${a.k}${j}"]:checked`).value});const p=Math.round(s/(a.q.length*4)*100);score+=p*a.w/100;return {...a,p};});
+  score=Math.round(score);
+  let g,d;
+  if(score>=85){g='본질이 좋은 병원';d='병원 안이 탄탄합니다. 이런 병원은 온라인 마케팅을 시작하면 매출이 바로 반응합니다. 아직 온라인을 제대로 하지 않고 있다면 지금이 가장 좋은 때입니다.';}
+  else if(score>=65){g='기본은 갖춘 병원';d='큰 틀은 잡혀 있습니다. 다만 아래 점수가 낮은 영역 1~2곳이 광고 효과를 갉아먹고 있을 수 있습니다. 그곳부터 막으면 같은 광고비로 결과가 달라집니다.';}
+  else if(score>=45){g='밑 빠진 독 주의';d='광고비를 늘리기 전에 병원 안부터 점검해야 합니다. 지금 상태로 광고를 늘리면, 환자는 와도 리뷰와 재방문으로 이어지지 않을 가능성이 큽니다.';}
+  else {g='밑 빠진 독';d='지금은 광고를 늘릴 때가 아닙니다. 한 달 광고를 멈춰도 크게 떨어지지 않습니다. 그 시간에 직원, 응대, 진료부터 점검하세요. 이 순서를 지키면 나중에 쓰는 광고비가 몇 배로 돌아옵니다.';}
+  if(size==='m'||size==='l'){d+=' 직원이 10명 이상이라면 내부 만족도 조사(갤럽 Q12)를 가장 먼저 하시길 권합니다.';}
+  document.getElementById('rScore').textContent=score;
+  document.getElementById('rGrade').textContent=g;
+  document.getElementById('rDesc').textContent=d;
+  document.getElementById('rAreas').innerHTML=res.map(r=>`<div class="area"><div class="nm">${r.nm}</div><div class="b"><i style="width:${r.p}%;background:${color(r.p)}"></i></div><div class="v">${r.p}점</div></div>`).join('');
+  const weak=[...res].sort((a,b)=>a.p-b.p||b.w-a.w).slice(0,3);
+  document.getElementById('rFix').innerHTML=`<h3>먼저 막아야 할 곳 3가지</h3><p class="why" style="font-size:15px;color:#6e6e73">점수가 낮은 순서입니다. 하나씩, 이번 달에 해볼 수 있는 것부터 적었습니다.</p>`+weak.map((r,i)=>`<div class="card"><div class="h"><span>${i+1}</span>${r.nm} <span style="color:${color(r.p)};margin-left:4px">${r.p}점</span></div><div class="s">${r.why}</div><ul>${r.fix.map(f=>`<li>${f}</li>`).join('')}</ul></div>`).join('');
+  LAST=`[우리 병원 마케팅 전 자가진단]\n총점 ${score}/100 (${g})\n`+res.map(r=>`- ${r.nm}: ${r.p}점`).join('\n')+`\n먼저 막을 곳: ${weak.map(r=>r.nm).join(', ')}\n진단하기: ${location.href.split('#')[0]}`;
+  document.getElementById('quiz').style.display='none';document.getElementById('result').style.display='block';window.scrollTo(0,0);
+}
+function copyResult(){const done=()=>{const t=document.getElementById('toast');t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+ if(navigator.clipboard)navigator.clipboard.writeText(LAST).then(done).catch(()=>{prompt('아래 내용을 복사하세요',LAST)});else prompt('아래 내용을 복사하세요',LAST);}
+</script>
+</body>
+</html>
